@@ -1,0 +1,153 @@
+{
+  "currency": "INR",
+  "classes": {
+    "1A": {
+      "full_name": "AC First Class",
+      "is_ac": true,
+      "rate_per_km": 3.95,
+      "min_distance_km": 100,
+      "reservation_charge": 60.0,
+      "superfast_charge": 75.0,
+      "tatkal_allowed": false,
+      "tatkal_percent": 0.0,
+      "tatkal_min": 0.0,
+      "tatkal_max": 0.0,
+      "flat_cancel_fee_gt_48h": 240.0
+    },
+    "EC": {
+      "full_name": "Executive Chair Car",
+      "is_ac": true,
+      "rate_per_km": 3.40,
+      "min_distance_km": 100,
+      "reservation_charge": 60.0,
+      "superfast_charge": 75.0,
+      "tatkal_allowed": false,
+      "tatkal_percent": 0.0,
+      "tatkal_min": 0.0,
+      "tatkal_max": 0.0,
+      "flat_cancel_fee_gt_48h": 240.0
+    },
+    "2A": {
+      "full_name": "AC 2-Tier",
+      "is_ac": true,
+      "rate_per_km": 2.45,
+      "min_distance_km": 100,
+      "reservation_charge": 50.0,
+      "superfast_charge": 45.0,
+      "tatkal_allowed": true,
+      "tatkal_percent": 0.30,
+      "tatkal_min": 400.0,
+      "tatkal_max": 500.0,
+      "flat_cancel_fee_gt_48h": 200.0
+    },
+    "3A": {
+      "full_name": "AC 3-Tier",
+      "is_ac": true,
+      "rate_per_km": 1.72,
+      "min_distance_km": 100,
+      "reservation_charge": 40.0,
+      "superfast_charge": 45.0,
+      "tatkal_allowed": true,
+      "tatkal_percent": 0.30,
+      "tatkal_min": 300.0,
+      "tatkal_max": 400.0,
+      "flat_cancel_fee_gt_48h": 180.0
+    },
+    "CC": {
+      "full_name": "AC Chair Car",
+      "is_ac": true,
+      "rate_per_km": 1.68,
+      "min_distance_km": 75,
+      "reservation_charge": 40.0,
+      "superfast_charge": 45.0,
+      "tatkal_allowed": true,
+      "tatkal_percent": 0.30,
+      "tatkal_min": 125.0,
+      "tatkal_max": 225.0,
+      "flat_cancel_fee_gt_48h": 180.0
+    },
+    "SL": {
+      "full_name": "Sleeper Class",
+      "is_ac": false,
+      "rate_per_km": 0.68,
+      "min_distance_km": 100,
+      "reservation_charge": 20.0,
+      "superfast_charge": 30.0,
+      "tatkal_allowed": true,
+      "tatkal_percent": 0.30,
+      "tatkal_min": 100.0,
+      "tatkal_max": 200.0,
+      "flat_cancel_fee_gt_48h": 120.0
+    }
+  },
+  "train_type_multipliers": {
+    "Vande Bharat": 1.22,
+    "Rajdhani": 1.18,
+    "Shatabdi": 1.15,
+    "Duronto": 1.14,
+    "Superfast": 1.05,
+    "Express": 1.00
+  },
+  "concessions": {
+    "adult": 0.0,
+    "senior": 0.40,
+    "child": 0.50
+  },
+  "taxes_and_fees": {
+    "ac_gst_rate": 0.05,
+    "non_ac_gst_rate": 0.0,
+    "ac_convenience_fee": 35.40,
+    "non_ac_convenience_fee": 17.70
+  },
+  "cancellation_rules": [
+    {
+      "rule_id": "Rule-C1",
+      "label": "Confirmed Ticket (> 48 hours before scheduled departure)",
+      "min_hours": 48.0,
+      "max_hours": 99999.0,
+      "status": "CONFIRMED",
+      "type": "flat_per_passenger",
+      "description": "Flat per-passenger cancellation fee by class (1A/EC: Rs.240, 2A: Rs.200, 3A/CC: Rs.180, SL: Rs.120) plus 5% GST on AC classes."
+    },
+    {
+      "rule_id": "Rule-C2",
+      "label": "Confirmed Ticket (12 to 48 hours before scheduled departure)",
+      "min_hours": 12.0,
+      "max_hours": 48.0,
+      "status": "CONFIRMED",
+      "type": "percent_with_min_flat",
+      "percent": 0.25,
+      "description": "25% of refundable ticket fare subject to the minimum flat per-passenger class cancellation fee, plus 5% GST on AC classes."
+    },
+    {
+      "rule_id": "Rule-C3",
+      "label": "Confirmed Ticket (4 to 12 hours before scheduled departure)",
+      "min_hours": 4.0,
+      "max_hours": 12.0,
+      "status": "CONFIRMED",
+      "type": "percent_with_min_flat",
+      "percent": 0.50,
+      "description": "50% of refundable ticket fare subject to the minimum flat per-passenger class cancellation fee, plus 5% GST on AC classes."
+    },
+    {
+      "rule_id": "Rule-C4",
+      "label": "Confirmed Ticket (< 4 hours before scheduled departure / Post-Charting)",
+      "min_hours": -99999.0,
+      "max_hours": 4.0,
+      "status": "CONFIRMED",
+      "type": "no_refund",
+      "percent": 1.00,
+      "description": "No refund admissible once less than 4 hours remain before scheduled train departure (100% fare forfeiture)."
+    },
+    {
+      "rule_id": "Rule-C5",
+      "label": "Waitlisted Ticket (>= 30 minutes before scheduled departure)",
+      "min_hours": 0.5,
+      "max_hours": 99999.0,
+      "status": "WAITLISTED",
+      "type": "clerkage_per_passenger",
+      "flat_clerkage": 60.0,
+      "description": "Flat Rs.60 per-passenger clerkage deducted on waitlisted tickets cancelled at least 30 minutes prior to departure."
+    }
+  ]
+}

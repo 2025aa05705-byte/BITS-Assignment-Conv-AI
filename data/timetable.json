@@ -1,0 +1,224 @@
+{
+  "trains": [
+    {
+      "train_number": "12952",
+      "train_name": "Mumbai Rajdhani Express",
+      "train_type": "Rajdhani",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["1A", "2A", "3A"],
+      "base_inventory": {"1A": 12, "2A": 34, "3A": 68},
+      "stops": [
+        {"station_code": "NDLS", "arrival": null, "departure": "16:55", "day_offset": 0, "distance_km": 0, "platform": "3"},
+        {"station_code": "KOTA", "arrival": "21:30", "departure": "21:40", "day_offset": 0, "distance_km": 465, "platform": "2"},
+        {"station_code": "ST", "arrival": "05:28", "departure": "05:33", "day_offset": 1, "distance_km": 1123, "platform": "1"},
+        {"station_code": "MMCT", "arrival": "08:35", "departure": null, "day_offset": 1, "distance_km": 1386, "platform": "1"}
+      ]
+    },
+    {
+      "train_number": "12951",
+      "train_name": "New Delhi Rajdhani Express",
+      "train_type": "Rajdhani",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["1A", "2A", "3A"],
+      "base_inventory": {"1A": 10, "2A": 28, "3A": 62},
+      "stops": [
+        {"station_code": "MMCT", "arrival": null, "departure": "17:00", "day_offset": 0, "distance_km": 0, "platform": "1"},
+        {"station_code": "ST", "arrival": "19:43", "departure": "19:48", "day_offset": 0, "distance_km": 263, "platform": "2"},
+        {"station_code": "KOTA", "arrival": "03:15", "departure": "03:25", "day_offset": 1, "distance_km": 921, "platform": "1"},
+        {"station_code": "NDLS", "arrival": "08:32", "departure": null, "day_offset": 1, "distance_km": 1386, "platform": "4"}
+      ]
+    },
+    {
+      "train_number": "12954",
+      "train_name": "August Kranti Tejas Rajdhani",
+      "train_type": "Rajdhani",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["1A", "2A", "3A"],
+      "base_inventory": {"1A": 0, "2A": 18, "3A": 44},
+      "stops": [
+        {"station_code": "NZM", "arrival": null, "departure": "17:15", "day_offset": 0, "distance_km": 0, "platform": "4"},
+        {"station_code": "KOTA", "arrival": "22:05", "departure": "22:15", "day_offset": 0, "distance_km": 458, "platform": "2"},
+        {"station_code": "ST", "arrival": "06:15", "departure": "06:20", "day_offset": 1, "distance_km": 1115, "platform": "1"},
+        {"station_code": "BDTS", "arrival": "09:30", "departure": "09:33", "day_offset": 1, "distance_km": 1366, "platform": "3"},
+        {"station_code": "MMCT", "arrival": "10:05", "departure": null, "day_offset": 1, "distance_km": 1378, "platform": "2"}
+      ]
+    },
+    {
+      "train_number": "12138",
+      "train_name": "Punjab Mail Superfast",
+      "train_type": "Superfast",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["1A", "2A", "3A", "SL"],
+      "base_inventory": {"1A": 6, "2A": 22, "3A": 54, "SL": 110},
+      "stops": [
+        {"station_code": "NDLS", "arrival": null, "departure": "05:15", "day_offset": 0, "distance_km": 0, "platform": "7"},
+        {"station_code": "BPL", "arrival": "16:40", "departure": "16:50", "day_offset": 0, "distance_km": 701, "platform": "2"},
+        {"station_code": "CSMT", "arrival": "07:35", "departure": null, "day_offset": 1, "distance_km": 1542, "platform": "12"}
+      ]
+    },
+    {
+      "train_number": "22210",
+      "train_name": "Mumbai Central Duronto Express",
+      "train_type": "Duronto",
+      "running_days": ["Tue", "Sat"],
+      "classes": ["1A", "2A", "3A"],
+      "base_inventory": {"1A": 8, "2A": 24, "3A": 58},
+      "stops": [
+        {"station_code": "NDLS", "arrival": null, "departure": "22:10", "day_offset": 0, "distance_km": 0, "platform": "5"},
+        {"station_code": "KOTA", "arrival": "03:00", "departure": "03:05", "day_offset": 1, "distance_km": 465, "platform": "1"},
+        {"station_code": "MMCT", "arrival": "15:50", "departure": null, "day_offset": 1, "distance_km": 1386, "platform": "3"}
+      ]
+    },
+    {
+      "train_number": "12302",
+      "train_name": "Howrah Rajdhani Express",
+      "train_type": "Rajdhani",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Sat", "Sun"],
+      "classes": ["1A", "2A", "3A"],
+      "base_inventory": {"1A": 10, "2A": 30, "3A": 64},
+      "stops": [
+        {"station_code": "NDLS", "arrival": null, "departure": "16:50", "day_offset": 0, "distance_km": 0, "platform": "16"},
+        {"station_code": "CNB", "arrival": "21:32", "departure": "21:37", "day_offset": 0, "distance_km": 440, "platform": "4"},
+        {"station_code": "HWH", "arrival": "09:55", "departure": null, "day_offset": 1, "distance_km": 1451, "platform": "9"}
+      ]
+    },
+    {
+      "train_number": "12301",
+      "train_name": "New Delhi Howrah Rajdhani",
+      "train_type": "Rajdhani",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sun"],
+      "classes": ["1A", "2A", "3A"],
+      "base_inventory": {"1A": 9, "2A": 28, "3A": 60},
+      "stops": [
+        {"station_code": "HWH", "arrival": null, "departure": "08:50", "day_offset": 0, "distance_km": 0, "platform": "9"},
+        {"station_code": "CNB", "arrival": "20:00", "departure": "20:05", "day_offset": 0, "distance_km": 1011, "platform": "3"},
+        {"station_code": "NDLS", "arrival": "01:15", "departure": null, "day_offset": 1, "distance_km": 1451, "platform": "15"}
+      ]
+    },
+    {
+      "train_number": "12273",
+      "train_name": "Howrah New Delhi Duronto Express",
+      "train_type": "Duronto",
+      "running_days": ["Mon", "Fri", "Sun"],
+      "classes": ["1A", "2A", "3A", "SL"],
+      "base_inventory": {"1A": 6, "2A": 20, "3A": 50, "SL": 92},
+      "stops": [
+        {"station_code": "HWH", "arrival": null, "departure": "18:20", "day_offset": 0, "distance_km": 0, "platform": "8"},
+        {"station_code": "CNB", "arrival": "05:55", "departure": "06:00", "day_offset": 1, "distance_km": 1011, "platform": "1"},
+        {"station_code": "NDLS", "arrival": "11:45", "departure": null, "day_offset": 1, "distance_km": 1451, "platform": "12"}
+      ]
+    },
+    {
+      "train_number": "20608",
+      "train_name": "Mysuru Chennai Vande Bharat Express",
+      "train_type": "Vande Bharat",
+      "running_days": ["Mon", "Tue", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["CC", "EC"],
+      "base_inventory": {"CC": 72, "EC": 14},
+      "stops": [
+        {"station_code": "SBC", "arrival": null, "departure": "07:50", "day_offset": 0, "distance_km": 0, "platform": "6"},
+        {"station_code": "MAS", "arrival": "12:20", "departure": null, "day_offset": 0, "distance_km": 362, "platform": "4"}
+      ]
+    },
+    {
+      "train_number": "12028",
+      "train_name": "Bengaluru Chennai Shatabdi Express",
+      "train_type": "Shatabdi",
+      "running_days": ["Mon", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["CC", "EC"],
+      "base_inventory": {"CC": 64, "EC": 2},
+      "stops": [
+        {"station_code": "SBC", "arrival": null, "departure": "06:00", "day_offset": 0, "distance_km": 0, "platform": "1"},
+        {"station_code": "MAS", "arrival": "11:00", "departure": null, "day_offset": 0, "distance_km": 362, "platform": "5"}
+      ]
+    },
+    {
+      "train_number": "12608",
+      "train_name": "Lalbagh Superfast Express",
+      "train_type": "Superfast",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["CC", "SL"],
+      "base_inventory": {"CC": 48, "SL": 120},
+      "stops": [
+        {"station_code": "SBC", "arrival": null, "departure": "15:30", "day_offset": 0, "distance_km": 0, "platform": "3"},
+        {"station_code": "MAS", "arrival": "21:35", "departure": null, "day_offset": 0, "distance_km": 362, "platform": "7"}
+      ]
+    },
+    {
+      "train_number": "12007",
+      "train_name": "Chennai Bengaluru Shatabdi Express",
+      "train_type": "Shatabdi",
+      "running_days": ["Mon", "Tue", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["CC", "EC"],
+      "base_inventory": {"CC": 58, "EC": 12},
+      "stops": [
+        {"station_code": "MAS", "arrival": null, "departure": "06:00", "day_offset": 0, "distance_km": 0, "platform": "5"},
+        {"station_code": "SBC", "arrival": "11:00", "departure": null, "day_offset": 0, "distance_km": 362, "platform": "1"}
+      ]
+    },
+    {
+      "train_number": "12123",
+      "train_name": "Deccan Queen Superfast",
+      "train_type": "Superfast",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["CC", "EC"],
+      "base_inventory": {"CC": 80, "EC": 16},
+      "stops": [
+        {"station_code": "CSMT", "arrival": null, "departure": "17:10", "day_offset": 0, "distance_km": 0, "platform": "9"},
+        {"station_code": "PUNE", "arrival": "20:25", "departure": null, "day_offset": 0, "distance_km": 192, "platform": "1"}
+      ]
+    },
+    {
+      "train_number": "12015",
+      "train_name": "Ajmer Shatabdi Express",
+      "train_type": "Shatabdi",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["CC", "EC"],
+      "base_inventory": {"CC": 70, "EC": 15},
+      "stops": [
+        {"station_code": "NDLS", "arrival": null, "departure": "06:10", "day_offset": 0, "distance_km": 0, "platform": "1"},
+        {"station_code": "JP", "arrival": "10:40", "departure": null, "day_offset": 0, "distance_km": 309, "platform": "2"}
+      ]
+    },
+    {
+      "train_number": "12438",
+      "train_name": "Secunderabad Hazrat Nizamuddin Rajdhani",
+      "train_type": "Rajdhani",
+      "running_days": ["Wed", "Sun"],
+      "classes": ["1A", "2A", "3A"],
+      "base_inventory": {"1A": 8, "2A": 26, "3A": 56},
+      "stops": [
+        {"station_code": "SC", "arrival": null, "departure": "12:50", "day_offset": 0, "distance_km": 0, "platform": "1"},
+        {"station_code": "NGP", "arrival": "20:15", "departure": "20:20", "day_offset": 0, "distance_km": 581, "platform": "2"},
+        {"station_code": "BPL", "arrival": "01:55", "departure": "02:05", "day_offset": 1, "distance_km": 971, "platform": "1"},
+        {"station_code": "NZM", "arrival": "10:40", "departure": null, "day_offset": 1, "distance_km": 1666, "platform": "5"}
+      ]
+    },
+    {
+      "train_number": "20901",
+      "train_name": "Mumbai Gandhinagar Vande Bharat Express",
+      "train_type": "Vande Bharat",
+      "running_days": ["Mon", "Tue", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["CC", "EC"],
+      "base_inventory": {"CC": 76, "EC": 16},
+      "stops": [
+        {"station_code": "MMCT", "arrival": null, "departure": "06:00", "day_offset": 0, "distance_km": 0, "platform": "1"},
+        {"station_code": "ST", "arrival": "08:40", "departure": "08:43", "day_offset": 0, "distance_km": 263, "platform": "1"},
+        {"station_code": "ADI", "arrival": "11:25", "departure": null, "day_offset": 0, "distance_km": 493, "platform": "2"}
+      ]
+    },
+    {
+      "train_number": "12394",
+      "train_name": "Sampoorna Kranti Superfast Express",
+      "train_type": "Superfast",
+      "running_days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "classes": ["1A", "2A", "3A", "SL"],
+      "base_inventory": {"1A": 6, "2A": 24, "3A": 60, "SL": 115},
+      "stops": [
+        {"station_code": "ANVT", "arrival": null, "departure": "17:30", "day_offset": 0, "distance_km": 0, "platform": "2"},
+        {"station_code": "CNB", "arrival": "22:30", "departure": "22:35", "day_offset": 0, "distance_km": 428, "platform": "1"},
+        {"station_code": "PNBE", "arrival": "06:35", "departure": null, "day_offset": 1, "distance_km": 994, "platform": "4"}
+      ]
+    }
+  ]
+}
