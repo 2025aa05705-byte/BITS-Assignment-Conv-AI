@@ -1,6 +1,6 @@
 """Module 2: Multi-Turn Dialogue State Tracker (DST) & Policy Manager.
 
-Owned by Member 2: Sourav Agarwal (BITS ID: 2025aa05978)
+Owned by: Sourav Agarwal (BITS ID: 2025aa05978)
 """
 
 from .manager import DialogueManager

@@ -1,6 +1,6 @@
 """Unit & Component Tests for Module 2: Multi-Turn Dialogue State Tracker & Validator.
 
-Owned by Member 2: Sourav Agarwal (BITS ID: 2025aa05978 | GitHub: hapsourav)
+Owned by: Sourav Agarwal (BITS ID: 2025aa05978)
 """
 
 from __future__ import annotations
