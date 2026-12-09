@@ -8,10 +8,10 @@ Topic (Group 175): Answer fare and schedule questions from a sample timetable, r
 
 | Member | BITS ID | GitHub | Owned Module | Key Files |
 |---|---|---|---|---|
-| Preeti Pal | 2025aa05988 | preetisha5 | Module 1: NLU & Station Disambiguation | `rail_assistant/nlu/`, `data/intent_training_data.json`, `tests/test_member1_nlu_stations.py` |
-| Sourav Agarwal | 2025aa05978 | hapsourav | Module 2: Multi-Turn Dialogue State & Validation | `rail_assistant/dialogue/`, `tests/test_member2_dialogue_dst.py`, `tests/test_e2e_scenarios.py` |
-| Sagar Konde | 2025aa05923 | coderwings | Module 3: Timetable Search & Fare Calculation | `rail_assistant/services/timetable_service.py`, `rail_assistant/services/fare_engine.py`, `data/stations.json`, `data/timetable.json`, `data/fare_rules.json`, `tests/test_member3_timetable_fare.py` |
-| Vishal Pandey | 2025aa05705 | vatsavish-commits | Module 4: Booking/Cancellation Service & Streamlit UI | `app.py`, `rail_assistant/services/booking_service.py`, `rail_assistant/nlg/response_generator.py`, `rail_assistant/cli.py`, `data/bookings_seed.json`, `tests/test_member4_booking_app.py` |
+| Preeti Pal | 2025aa05988 | Module 1: NLU & Station Disambiguation | `rail_assistant/nlu/`, `data/intent_training_data.json`, `tests/test_member1_nlu_stations.py` |
+| Sourav Agarwal | 2025aa05978 | Module 2: Multi-Turn Dialogue State & Validation | `rail_assistant/dialogue/`, `tests/test_member2_dialogue_dst.py`, `tests/test_e2e_scenarios.py` |
+| Sagar Konde | 2025aa05923 | Module 3: Timetable Search & Fare Calculation | `rail_assistant/services/timetable_service.py`, `rail_assistant/services/fare_engine.py`, `data/stations.json`, `data/timetable.json`, `data/fare_rules.json`, `tests/test_member3_timetable_fare.py` |
+| Vishal Pandey | 2025aa05705 | Module 4: Booking/Cancellation Service & Streamlit UI | `app.py`, `rail_assistant/services/booking_service.py`, `rail_assistant/nlg/response_generator.py`, `rail_assistant/cli.py`, `data/bookings_seed.json`, `tests/test_member4_booking_app.py` |
 
 ## Features
 
