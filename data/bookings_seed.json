@@ -1,0 +1,132 @@
+[
+  {
+    "pnr": "RLY102938",
+    "status": "CONFIRMED",
+    "train_number": "12952",
+    "train_name": "Mumbai Rajdhani Express",
+    "train_type": "Rajdhani",
+    "origin_code": "NDLS",
+    "origin_name": "New Delhi",
+    "destination_code": "MMCT",
+    "destination_name": "Mumbai Central",
+    "departure_time": "16:55",
+    "arrival_time": "08:35",
+    "relative_departure_hours": 72.0,
+    "distance_km": 1386,
+    "travel_class": "3A",
+    "quota": "GN",
+    "passengers": [
+      {"name": "Aarav Sharma", "age": 32, "category": "adult"},
+      {"name": "Meera Sharma", "age": 29, "category": "adult"}
+    ],
+    "seat_allocations": ["B3-21 (LB)", "B3-22 (MB)"]
+  },
+  {
+    "pnr": "RLY204819",
+    "status": "CONFIRMED",
+    "train_number": "12302",
+    "train_name": "Howrah Rajdhani Express",
+    "train_type": "Rajdhani",
+    "origin_code": "NDLS",
+    "origin_name": "New Delhi",
+    "destination_code": "HWH",
+    "destination_name": "Howrah Junction",
+    "departure_time": "16:50",
+    "arrival_time": "09:55",
+    "relative_departure_hours": 26.0,
+    "distance_km": 1451,
+    "travel_class": "2A",
+    "quota": "GN",
+    "passengers": [
+      {"name": "Rohan Verma", "age": 41, "category": "adult"},
+      {"name": "Kavita Verma", "age": 38, "category": "adult"}
+    ],
+    "seat_allocations": ["A1-14 (LB)", "A1-15 (UB)"]
+  },
+  {
+    "pnr": "RLY309451",
+    "status": "CONFIRMED",
+    "train_number": "12007",
+    "train_name": "Shatabdi Express",
+    "train_type": "Shatabdi",
+    "origin_code": "MAS",
+    "origin_name": "MGR Chennai Central",
+    "destination_code": "SBC",
+    "destination_name": "KSR Bengaluru City Junction",
+    "departure_time": "06:00",
+    "arrival_time": "11:00",
+    "relative_departure_hours": 7.5,
+    "distance_km": 362,
+    "travel_class": "CC",
+    "quota": "GN",
+    "passengers": [
+      {"name": "Karthik Nair", "age": 35, "category": "adult"}
+    ],
+    "seat_allocations": ["C4-32 (WS)"]
+  },
+  {
+    "pnr": "RLY418720",
+    "status": "CONFIRMED",
+    "train_number": "12123",
+    "train_name": "Deccan Queen Superfast",
+    "train_type": "Superfast",
+    "origin_code": "CSMT",
+    "origin_name": "Chhatrapati Shivaji Maharaj Terminus",
+    "destination_code": "PUNE",
+    "destination_name": "Pune Junction",
+    "departure_time": "17:10",
+    "arrival_time": "20:25",
+    "relative_departure_hours": 2.0,
+    "distance_km": 192,
+    "travel_class": "CC",
+    "quota": "GN",
+    "passengers": [
+      {"name": "Sneha Kulkarni", "age": 27, "category": "adult"}
+    ],
+    "seat_allocations": ["C2-18 (AS)"]
+  },
+  {
+    "pnr": "RLY527604",
+    "status": "WAITLISTED",
+    "train_number": "12954",
+    "train_name": "August Kranti Tejas Rajdhani",
+    "train_type": "Rajdhani",
+    "origin_code": "NZM",
+    "origin_name": "Hazrat Nizamuddin",
+    "destination_code": "MMCT",
+    "destination_name": "Mumbai Central",
+    "departure_time": "17:15",
+    "arrival_time": "10:05",
+    "relative_departure_hours": 18.0,
+    "distance_km": 1378,
+    "travel_class": "3A",
+    "quota": "GN",
+    "passengers": [
+      {"name": "Deepak Joshi", "age": 46, "category": "adult"},
+      {"name": "Ananya Joshi", "age": 14, "category": "adult"}
+    ],
+    "seat_allocations": ["WL/4", "WL/5"]
+  },
+  {
+    "pnr": "RLY639112",
+    "status": "CANCELLED",
+    "train_number": "12015",
+    "train_name": "Ajmer Shatabdi Express",
+    "train_type": "Shatabdi",
+    "origin_code": "NDLS",
+    "origin_name": "New Delhi",
+    "destination_code": "JP",
+    "destination_name": "Jaipur Junction",
+    "departure_time": "06:10",
+    "arrival_time": "10:40",
+    "relative_departure_hours": 36.0,
+    "distance_km": 309,
+    "travel_class": "CC",
+    "quota": "GN",
+    "passengers": [
+      {"name": "Priya Singh", "age": 31, "category": "adult"}
+    ],
+    "seat_allocations": ["C1-09 (WS)"],
+    "cancellation_id": "CAN-900112"
+  }
+]
